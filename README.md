@@ -502,6 +502,11 @@ format:
   - Key Words: Visual Reasoning, Large Language Model
   - ExpEnv: [A-OKVQA](), [OK-VQA](), [e-SNLI-VE](), [VSR]()
 
+- [BEDD: The MineRL BASALT Evaluation and Demonstrations Dataset for Training and Benchmarking Agents that Solve Fuzzy Tasks](https://arxiv.org/abs/2312.02405)
+  - Stephanie Milani, Anssi Kanervisto, Karolis Ramanauskas, Sander Schulhoff, Brandon Houghton, Rohin Shah
+  - Key Words: dataset, benchmark, imitation learning, learning from human feedback, human evaluation
+  - ExpEnv: [MineRL BASALT (Minecraft)](https://github.com/minerllabs/basalt-benchmark)
+
 ### NeurIPS 2022
 - [MineDojo: Building Open-Ended Embodied Agents with Internet-Scale Knowledge](https://arxiv.org/abs/2206.08853)
   - Linxi Fan, Guanzhi Wang, Yunfan Jiang, etc. 
