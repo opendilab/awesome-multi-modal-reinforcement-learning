@@ -670,6 +670,11 @@ format:
   - ExpEnv: None
 
 ### ArXiv
+- [Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model](https://arxiv.org/abs/2610.32177)
+  - Khai Loong Aw, Klemen Kotar, Baihan Zhang, Yifan Liu, Lilian Chen, Atlas Kazemian, Rahul Venkatesh, Daniel Yamins
+  - Key Words: Multimodal Reinforcement Learning, GRPO, Video Question Answering
+  - ExpEnv: Video question answering with adaptive visual representations
+
 - [Spatialvlm: Endowing vision-language models with spatial reasoning capabilities](https://arxiv.org/pdf/2401.12168)
   - Boyuan Chen, Zhuo Xu, Sean Kirmani, Brian Ichter, Danny Driess, Pete Florence, Dorsa Sadigh, Leonidas Guibas, Fei Xia
   - Key Words: Visual Question Answering, 3D Spatial Reasoning
